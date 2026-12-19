@@ -32,12 +32,10 @@ Lancement local
     Lancer l'application : streamlit run application/Home.py
 
 Déploiement
-
-    ## Déploiement
-
-    Le site est servi sur netlify avec ce lien https://jeusongo.netlify.app 
      
     Le projet est compatible avec : GitHub;  Streamlit Community Cloud.
+
+ Lien du site : https://freelancednet.streamlit.app
 
 Structure du projet
 
