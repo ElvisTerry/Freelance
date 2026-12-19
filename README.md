@@ -33,6 +33,10 @@ Lancement local
 
 Déploiement
 
+    ## Déploiement
+
+    Le site est servi sur netlify avec ce lien https://jeusongo.netlify.app 
+     
     Le projet est compatible avec : GitHub;  Streamlit Community Cloud.
 
 Structure du projet
